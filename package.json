@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-domain-and-range",
+  "version": "1.0.0",
+  "description": "Domain and range of seven standard functions: whether a value may go in, what comes out, and whether that output is allowed - an Arabic maths study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "functions", "domain", "range", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
